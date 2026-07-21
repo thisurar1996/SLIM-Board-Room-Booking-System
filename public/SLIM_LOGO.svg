@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00AEEF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0077B5;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="10" width="50" height="40" rx="4" fill="url(#grad)"/>
+  <text x="25" y="38" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white" text-anchor="middle">S</text>
+  <text x="60" y="42" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#1a1a2e">SLIM</text>
+  <text x="125" y="42" font-family="Arial, sans-serif" font-size="11" fill="#666" letter-spacing="1">Sri Lanka Institute of Marketing</text>
+</svg>
